@@ -1,0 +1,7 @@
+# Install compatible GPU/CUDA versions in a dedicated environment.
+torch
+transformers
+datasets
+peft
+bitsandbytes
+trl

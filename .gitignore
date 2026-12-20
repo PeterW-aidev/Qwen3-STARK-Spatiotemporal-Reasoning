@@ -1,0 +1,38 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# Raw or generated datasets
+STARK*/
+data/
+datasets/
+*.jsonl
+*.csv
+*.npy
+*.npz
+# Model artifacts
+models/
+checkpoints/
+sft_checkpoints/
+rl_checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+# Logs and output
+*.log
+results/
+outputs/
+conv_history/
+sft_validation.txt
+# Local and account-specific files
+*.pem
+*.key
+*.au
+.vscode/
+.idea/
+.DS_Store

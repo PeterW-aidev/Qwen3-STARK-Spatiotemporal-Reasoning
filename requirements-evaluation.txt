@@ -1,0 +1,8 @@
+# Indicative model-inference dependencies; select compatible versions.
+torch
+transformers
+peft
+bitsandbytes
+safetensors
+langgraph
+shapely

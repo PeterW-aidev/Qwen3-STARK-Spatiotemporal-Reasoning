@@ -1,0 +1,2 @@
+# Historical optional API client used by the data-generation script.
+google-generativeai

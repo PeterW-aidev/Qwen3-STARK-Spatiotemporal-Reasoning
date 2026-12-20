@@ -1,0 +1,3 @@
+# Indicative dependencies; no fully verified environment lockfile.
+langgraph
+shapely
